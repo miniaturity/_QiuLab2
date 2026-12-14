@@ -1,5 +1,4 @@
 import asyncio
-import sys
 import pygame
 from model import OthelloModel
 from agent import MinimaxAgent
