@@ -32,8 +32,8 @@ async def main():
 
     players = {'B': build_player(black, 'B', depth), 'W': build_player(white, 'W', depth)}
     controller = Controller(OthelloModel(), OthelloView(screen, PANEL), players)
-    controller.run()
-    await asyncio.sleep(0)
+    controller = Controller(OthelloModel(), OthelloView(screen, PANEL), players)
+    await controller.run()
 
 
 if __name__ == '__main__':
