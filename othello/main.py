@@ -9,7 +9,7 @@ CELL = 80
 PANEL = 60
 
 args = {
-    "black": "ai",
+    "black": "human",
     "white": "ai",
     "depth": 3
 }
@@ -27,7 +27,7 @@ async def main():
     depth = args['depth']
 
     pygame.init()
-    screen = pygame.display.set_mode((CELL * 8, CELL * 8 + PANEL), pygame.RESIZABLE)
+    screen = pygame.display.set_mode((CELL * 8, CELL * 8 + PANEL))
     pygame.display.set_caption("Othello")
 
     players = {'B': build_player(black, 'B', depth), 'W': build_player(white, 'W', depth)}
